@@ -1,0 +1,17 @@
+# 可救回的刪除區與備份
+預備刪除/
+*-備份-*
+
+# 金鑰與環境設定
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+
+# 系統、編輯器與測試產生的檔案
+Thumbs.db
+desktop.ini
+.DS_Store
+node_modules/
+.playwright-mcp/
